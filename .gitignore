@@ -1,0 +1,8 @@
+# your own settings, logs and fights (they hold player names)
+/user/
+/history/
+/dist/
+__pycache__/
+*.pyc
+*.pcap
+*.pcapng
